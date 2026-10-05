@@ -4,6 +4,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Rebuild on the 1st and 15th so new podcast episodes appear without a
+  # manual push; the build pulls the feed via fetch-episodes. Cron has no
+  # "every two weeks", so this is the closest fixed schedule. 06:00 UTC.
+  schedule:
+    - cron: "0 6 1,15 * *"
 
 # Allow the workflow to publish to GitHub Pages.
 permissions:

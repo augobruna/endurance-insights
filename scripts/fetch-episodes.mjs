@@ -178,6 +178,7 @@ const GUEST_OVERRIDES = {
   "ronja-hofsetter": "Ronja Hofstetter",
   "paul-robbinson": "Paul Robinson",
   "reto-brandli": "Reto Brändli",
+  "dr-thomas-mortelmans-ph-d": "Thomas Mortelmans",
 };
 
 /** Episodes whose guest the heuristic can't reach from the title alone. */
@@ -189,6 +190,7 @@ const GUEST_BY_SLUG_HINT = {
   "racing-in-endurance-bike-packing-events": "Julia Skrolewski",
   "the-power-of-cross-training": "",
   "navigating-first-marathons": "",
+  "the-art-and-science-of-bike-fitting": "Kai Sikorski",
 };
 
 /** Pull the leading run of capitalised words, e.g. "Markus Rummel founder of…". */

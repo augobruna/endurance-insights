@@ -7,7 +7,7 @@ The Human Endurance Podcast features two series: an Expert Series with specialis
 ## Pages
 
 - [Home](/): Podcast overview, hosts, series, featured episodes, and where to listen.
-- [Episodes](/podcast): All 45 episodes with show notes and guests.
+- [Episodes](/podcast): All 49 episodes with show notes and guests.
 - [Blog](/blog): Long-form articles on endurance training, race reports, and interviews.
 
 ## Blog posts
@@ -30,6 +30,10 @@ The Human Endurance Podcast features two series: an Expert Series with specialis
 
 ## Episodes
 
+- [The Art & Science of Bike Fitting](/podcast/the-art-and-science-of-bike-fitting-kai-sikorski) — with Kai Sikorski (2026-12-19)
+- [Common Running Mistakes & How to Fix Them](/podcast/common-running-mistakes-and-how-to-fix-them-jeff-cunningham) — with Jeff Cunningham (2026-11-16)
+- [Ultra Training, Fueling & the Future of Coaching](/podcast/ultra-training-fueling-and-the-future-jason-koop) — with Jason Koop (2026-10-23)
+- [Zone 2, Strength & Training by Feel](/podcast/zone-2-strength-and-training-by-feel-thomas-mortelmans) — with Thomas Mortelmans (2026-10-04)
 - [VO₂max, HRV, Lab Testing: What Actually Changes Your Training](/podcast/vo2max-hrv-lab-testing-what-actually-marco-altini) — with Marco Altini (2026-09-08)
 - [Why your trail race never goes to plan](/podcast/why-your-trail-race-never-goes-to-plan-ido-dassa) — with Ido Dassa (2026-08-29)
 - [Sports chiropractor and lifelong athlete on injury, recovery and building a body you can trust](/podcast/sports-chiropractor-and-lifelong-athlete-martin-kumm) — with Martin Kumm (2026-08-13)
